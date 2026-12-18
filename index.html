@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Beast Books — taking you to your book…</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<noscript><meta http-equiv="refresh" content="0; url=https://www.lulu.com/search?contributor=Beast+Kid"></noscript>
+</head>
+<body>
+<p>Taking you to your book on Lulu… <a id="go" href="https://www.lulu.com/search?contributor=Beast+Kid">Tap here if nothing happens</a>.</p>
+<script>
+var BOOKS = {
+"2mywy68":"https://www.lulu.com/shop/beast-kid/the-sunken-signal/paperback/product-2mywy68.html",
+"kvq5rnv":"https://www.lulu.com/shop/beast-kid/the-giant-squid-surprise/paperback/product-kvq5rnv.html",
+"e7gwk8d":"https://www.lulu.com/shop/beast-kid/the-deepest-dive/paperback/product-e7gwk8d.html",
+"yv4yd8k":"https://www.lulu.com/shop/beast-kid/the-glowing-bay/paperback/product-yv4yd8k.html",
+"zmqydyp":"https://www.lulu.com/shop/beast-kid/the-city-of-coral/paperback/product-zmqydyp.html",
+"zmqryj5":"https://www.lulu.com/shop/beast-kid/the-garage-gang-book-1-the-great-garage-lift-off/paperback/product-zmqryj5.html",
+"m29zy98":"https://www.lulu.com/shop/beast-kid/the-garage-gang-book-2-the-runaway-rocket-cart/paperback/product-m29zy98.html",
+"7k28vp7":"https://www.lulu.com/shop/beast-kid/the-garage-gang-book-3-the-garden-guardian/paperback/product-7k28vp7.html",
+"rm7r6n9":"https://www.lulu.com/shop/beast-kid/the-garage-gang-book-4-the-pancake-flip-o-matic/paperback/product-rm7r6n9.html",
+"2myrrm7":"https://www.lulu.com/shop/beast-kid/the-garage-gang-book-5-the-bark-beacon/paperback/product-2myrrm7.html",
+"2my48ew":"https://www.lulu.com/shop/beast-kid/the-moon-landing-mix-up/paperback/product-2my48ew.html",
+"p6zg4gr":"https://www.lulu.com/shop/beast-kid/the-first-flight-fumble/paperback/product-p6zg4gr.html",
+"gjeqz92":"https://www.lulu.com/shop/beast-kid/the-eureka-mix-up/paperback/product-gjeqz92.html",
+"nvy7nrw":"https://www.lulu.com/shop/beast-kid/the-printing-press-jam/paperback/product-nvy7nrw.html",
+"45z944q":"https://www.lulu.com/shop/beast-kid/the-balloon-animal-panic/paperback/product-45z944q.html",
+"yv4568d":"https://www.lulu.com/shop/beast-kid/beast-kids-unsolved-mysteries-vol-1/paperback/product-yv4568d.html",
+"yv4gq2j":"https://www.lulu.com/shop/beast-kid/winter-coloring-book/paperback/product-yv4gq2j.html",
+"e7gd2z2":"https://www.lulu.com/shop/beast-kid/winter-seek-and-find/paperback/product-e7gd2z2.html",
+"rm7r2pk":"https://www.lulu.com/shop/beast-kid/winter-word-search/paperback/product-rm7r2pk.html",
+"84gyqeg":"https://www.lulu.com/shop/beast-kid/winter-mazes/paperback/product-84gyqeg.html",
+"rm7r2nk":"https://www.lulu.com/shop/beast-kid/winter-puzzle-mix/paperback/product-rm7r2nk.html",
+"q6mgrv4":"https://www.lulu.com/shop/beast-kid/trouble-in-orbit/paperback/product-q6mgrv4.html",
+"v8em6vw":"https://www.lulu.com/shop/beast-kid/the-foghorn-ghost/paperback/product-v8em6vw.html",
+"gje9nj6":"https://www.lulu.com/shop/beast-kid/the-great-maplewood-bake-off/paperback/product-gje9nj6.html",
+"45zjv97":"https://www.lulu.com/shop/beast-kid/bolt-the-robot-dog/paperback/product-45zjv97.html",
+"e7gjejk":"https://www.lulu.com/shop/beast-kid/the-treehouse-city/paperback/product-e7gjejk.html",
+"657j4kn":"https://www.lulu.com/shop/beast-kid/the-great-snow-day-rescue/paperback/product-657j4kn.html",
+"84gjz7y":"https://www.lulu.com/shop/beast-kid/the-night-guards-secret/paperback/product-84gjz7y.html",
+"nvyjd29":"https://www.lulu.com/shop/beast-kid/storm-watch/paperback/product-nvyjd29.html",
+"je4je52":"https://www.lulu.com/shop/beast-kid/the-zoo-lost-and-found/paperback/product-je4je52.html",
+"gje9jvr":"https://www.lulu.com/shop/beast-kid/the-toy-hospital/paperback/product-gje9jvr.html"
+};
+var FALLBACK = "https://www.lulu.com/search?contributor=Beast+Kid";
+function target() {
+  var p = new URLSearchParams(location.search).get("products") || "";
+  var first = p.split(",")[0] || "";
+  var code = first.split(":")[0].trim();
+  return BOOKS[code] || FALLBACK;
+}
+var t = target();
+document.getElementById("go").href = t;
+location.replace(t);
+</script>
+</body>
+</html>
